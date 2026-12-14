@@ -8,6 +8,7 @@
 </head>
 <body>
 	<p></p>
+    <b></b>
 	<script>
 		// async function loadfile() {
 		// 	const data = await fetch("./sort_by_years.js")
@@ -18,6 +19,8 @@
 		// loadfile()
 
 		const p = document.querySelector("p")
+        const b = document.querySelector("b")
+
         // 第一次索引
         let i = getIndexDay()
         p.innerHTML = oneyear[i]
@@ -26,10 +29,12 @@
             i = getIndexDay()
     		p.innerHTML = oneyear[i]
         }, 30 * 60 * 1000)
-        // setInterval(() => {
-        //     i++
 
-        // }, 2 * 1000)
+        let m = 0
+        setInterval(() => {
+            m++
+            b.innerHTML = m
+        }, 1 * 1000)
 
         function getIndexDay() {
             const curr = new Date()
