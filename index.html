@@ -18,10 +18,18 @@
 		// loadfile()
 
 		const p = document.querySelector("p")
+        // 第一次索引
         let i = getIndexDay()
-        console.log(i)
-		p.innerHTML = oneyear[i]
-		console.log(oneyear[5])
+        p.innerHTML = oneyear[i]
+        // 进入循环索引
+        setInterval(() => {
+            i = getIndexDay()
+    		p.innerHTML = oneyear[i]
+        }, 30 * 60 * 1000)
+        // setInterval(() => {
+        //     i++
+
+        // }, 2 * 1000)
 
         function getIndexDay() {
             const curr = new Date()
