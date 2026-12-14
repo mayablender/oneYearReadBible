@@ -18,8 +18,17 @@
 		// loadfile()
 
 		const p = document.querySelector("p")
-		p.innerHTML = oneyear[6]
+        let i = getIndexDay()
+		p.innerHTML = oneyear[i]
 		console.log(oneyear[5])
+
+        function getIndexDay() {
+            const curr = new Date()
+            const firstDay = new Date(curr.getFullYear(), 0, 1)
+            const m = curr.getTime() - firstDay.getTime()
+            const index = m / (24 * 60 * 60 * 1000)
+            return index
+        }
 	</script>
 </body>
 </html>
