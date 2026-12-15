@@ -1,2 +1,2 @@
 # read-bible
-test static web page
+deploy by 20261215
