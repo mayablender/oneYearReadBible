@@ -283,8 +283,12 @@
 		let index
 		let i
 
-		// 类型值每年固定的，所以不用循环
+		// 初始化控件变量
+		i = getIndexDay()
 		typeNote.innerHTML = "圣经顺序全年阅读计划"
+		dateNote.innerHTML = new Date().toLocaleDateString()
+		lectionNote.innerHTML = oneyear[i]
+		recite.innerHTML = daily_lections[i]
     // 循环为页面赋值
 		setInterval(() => {
 			// 获取每天的索引时间
